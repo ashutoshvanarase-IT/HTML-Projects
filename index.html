@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <header>
+        <div><h1>Student Registration Form</h1></div>
+        <p>** Please fill the form carefully.</p>
+
+    </header>
+
+    <main>
+
+        <form action="/action/php">
+
+            <section>
+
+                <h3>Applicant's Information:</h3>
+
+                <table>
+
+                    <tr>
+                        <th><label for="first">First Name</label></th>
+                        <td><input type="text" id="first" placeholder="Type here" required> </td>
+                    </tr>
+
+                    <tr>
+                        <th><label for="last">Last Name</label></th>
+                        <td><input type="text" id="last" placeholder="Type here" required> </td>
+                    </tr>
+
+                    <tr>
+                        <th><label for="DOB">Date Of Birth</label></th>
+                        <td><input type="date" id="DOB" required> </td>
+                    </tr>
+
+                    <tr>
+                        <th><label for="email">Email</label></th>
+                        <td><input type="email" id="email" placeholder="Type here"></td>
+                    </tr>
+
+                    <tr>
+                        <th><label for="ph">Phone No</label></th>
+                        <td><input type="tel" id="ph" placeholder="Type here" required> </td>
+                    </tr>
+
+                    <tr>
+                        <th><label for = "grnder">Gender</label></th>
+                        <td>
+                            <input type = "radio" id = "gender" name = "gender" value = "Male">Male
+                            <input type = "radio" id = "gender" name = "gender" value = "Female">Female
+                            <input type = "radio" id = "gender" name = "gender" value = "Other">Other
+                        </td>
+                    </tr>
+
+                </table>
+
+            </section>
+
+            <hr>
+
+            <section>
+
+                <h3>Parent's Information</h3>
+
+                <table>
+
+                    <tr>
+                        <th><label for="father">Father's Name</label></th>
+                        <td><input type="text" id="father" placeholder="Type here" required></td>
+                    </tr>
+
+                    <tr>
+                        <th><label for="father_ph">Father's Phone No </label></th>
+                        <td><input type="tel" id="father_ph" placeholder="Type here" required></td>
+                    </tr>
+
+                    <tr>
+                        <th><label for="father_q">Father's Qualification</label></th>
+                        <td><input type="text" id="father_q" placeholder="Type here"></td>
+                    </tr>
+
+                </table>
+
+                <table>
+
+                    <tr>
+                        <th><label for="mother">Mother's Name</label></th>
+                        <td><input type="text" id="mother" placeholder="Type here" required></td>
+                    </tr>
+
+                    <tr>
+                        <th><label for="mother_ph">Mother's Phone No </label></th>
+                        <td><input type="tel" id="mother_ph" placeholder="Type here" required></td>
+                    </tr>
+
+                    <tr>
+                        <th><label for="mother_q">Mother's Qualification</label></th>
+                        <td><input type="text" id="mother_q" placeholder="Type here"></td>
+                    </tr>
+
+                </table>
+
+            </section>
+
+            <hr>
+
+            <section>
+
+                <h3>Residential Address </h3>
+                <textarea name="address" placeholder=" Type here" rows="5" cols="40" required></textarea>
+
+            </section>
+
+            <hr>
+
+            <section>
+
+                <h3>Payment method</h3>
+
+                <label for="upi">UPI</label>
+                <input type="radio" id="upi" name="payment" value="UPI">
+
+                <label for="bank_transfer">Bank transfer</label>
+                <input type="radio" id="bank_transfer" name="payment" value="Bank transfer">
+
+                <label for="card">Credit/Debit card</label>
+                <input type="radio" id="card" name="payment" value="Credit/Debit card">
+
+            </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <h3>Terms and Conditions</h3>
+        <p>I clarify that the provided information by me is correct
+        <p>
+        <p>I undertake to submit all the document in orignal for verificatiion</p>
+
+        <input type="checkbox" id="terms" name="terms" value="accepted" required>
+        <label for="terms">I accept all the tems and conditions</label>
+
+    </footer>
+
+    <hr>
+
+    <button type="    submit">Submit Form</button>
+    <button type="    reset">Reset Form</button>
+
+    </form>
+
+</body>
+
+</html>
